@@ -1,0 +1,4 @@
+"1) Filter down to ""Assigned"" = Yes only"
+"2) Filter down to ""Last Completed"" has value only "
+3) Use delimiter to get EPT ID
+4) Filter down to only users with EPT ID
